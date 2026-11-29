@@ -16,38 +16,6 @@
  },
  "alert_ref_gold": 3702.5,
  "seen": {
-  "gold silver reverse early losses as wall street rebounds ahead of thanksgiving kitco pm re": 1795649223,
-  "liesman why greenspan could bet on productivity and warsh needs to hike": 1795649223,
-  "gold holds decline as us tariff plans reinforce rate hike bets": 1795649223,
-  "gold futures settle off day s lows as yields u s dollar slip": 1795649223,
-  "arabica coffee recovers as heavy brazil rains spark short covering": 1795649223,
-  "daily:☕ Cà phê:2026-11-26": 1795649223,
-  "giá vàng giảm hơn 120 usd ounce sau tin mỹ sắp áp thuế": 1795649223,
-  "heavy rains in brazil boost arabica coffee prices": 1795649223,
-  "upgrade to us gdp figures keeps december rate rise in play for fed": 1795649223,
-  "dollar stays higher after slew of u s data": 1795649223,
-  "gold price falls to session lows as u s new home sales rise 14 2 in october": 1795649223,
-  "the silver trade that cost felix zulauf 50 and why he says gold s fall is different": 1795649223,
-  "u s jobless claims fall more than expected": 1795649223,
-  "us weekly jobless claims fall more than expected": 1795649223,
-  "fed s preferred inflation gauge accelerated to 3 8 in october likely sealing rate hike": 1795649223,
-  "fed s preferred inflation gauge accelerated to 3 8 in october raising the 2027 stakes for ": 1795649223,
-  "giá mua bán vàng nhẫn 4 số 9 và vàng miếng sjc giảm mạnh": 1795649223,
-  "gold price falls to 3 496 oz after u s durable goods rise 0 2 in october": 1795649223,
-  "gold price approaches 3 500 oz after u s weekly jobless claims fall to 189k": 1795649223,
-  "the fed is likely to raise rates in december what it means for your holiday spending": 1795649223,
-  "liquidity peaked first bitcoin fell then gold and now stocks here s how long the downturn ": 1795649223,
-  "morning call sheet tech selloff ai bubble concerns and fed rate hike risks": 1795649223,
-  "liesman nvidia whiplash tests kevin warsh s push to read market signals": 1795649223,
-  "treasury yields fall as investors seek safe havens": 1795649223,
-  "tỷ giá ổn định cơ hội để doanh nghiệp mạnh tay vay nợ nước ngoài": 1795649223,
-  "gold falls to more than one year low after data shows u s inflation rose further": 1795649223,
-  "these charts show how fed up americans are with the cost of streaming": 1795649223,
-  "gold falls to more than one year low after data shows us inflation rose further": 1795649223,
-  "watch what the pce data means for fed policy": 1795649223,
-  "watch core pce momentum remained elevated in october": 1795649223,
-  "giá cà phê đồng loạt tăng": 1795649223,
-  "the wsj dollar index falls 0 27 to 98 75": 1795649223,
   "giá vàng nhẫn pnj thấp hơn lên đến 2 triệu đồng lượng": 1795670269,
   "agricultural products today november 26 coffee and pepper prices fall rapidly": 1795670269,
   "nông sản hôm nay 26 11 giá cà phê hồ tiêu giảm nhanh": 1795670269,
@@ -187,7 +155,9 @@
   "gold silver platinum news opinion analysis": 1795907670,
   "daily:☕ Cà phê:2026-11-29": 1795907670,
   "wsj dollar index rises 0 42 this week to 98 75": 1795907670,
-  "snwgf snowline gold corp profile": 1795907670
+  "snwgf snowline gold corp profile": 1795907670,
+  "bản tin nông sản hôm nay 29 11 giá lúa gạo ít biến động giá cà phê tiếp tục tăng": 1795924346,
+  "daily:🥇 Vàng:2026-11-29": 1795924346
  },
  "usd": {
   "2026-11-25T08:30:00-05:00": {
@@ -195,7 +165,7 @@
   }
  },
  "cal": {
-  "fetched": 1795907672.146977,
+  "fetched": 1795924348.215875,
   "events": [
    {
     "title": "Core PCE Price Index m/m",
