@@ -16,26 +16,6 @@
  },
  "alert_ref_gold": 3702.5,
  "seen": {
-  "giá vàng nhẫn pnj thấp hơn lên đến 2 triệu đồng lượng": 1795670269,
-  "agricultural products today november 26 coffee and pepper prices fall rapidly": 1795670269,
-  "nông sản hôm nay 26 11 giá cà phê hồ tiêu giảm nhanh": 1795670269,
-  "behind the plunge falling to the lowest level in 3 years of coffee prices": 1795670269,
-  "gold steadies after hitting over 1 year low fed outlook in focus": 1795670269,
-  "daily:🥇 Vàng:2026-11-26": 1795670269,
-  "dollar steady as sliding yields temper safe haven bid": 1795670269,
-  "u s inflation could move near 4 in coming months economist": 1795670269,
-  "điểm tin 6h thuế bổ sung mỹ đề xuất áp với việt nam có thể giảm giá vàng thế giới mất mốc ": 1795670269,
-  "gold price today price of gold per ounce 24 hour spot chart": 1795670269,
-  "hot inflation data and shaky markets poise new test for fed ahead of december meeting": 1795670269,
-  "treasury yields extend fall after u s data flurry": 1795670269,
-  "fed policymakers at odds over causes of high inflation": 1795670269,
-  "fed survey shows continued economic growth sticky inflation in recent weeks": 1795670269,
-  "fed contacts expect costs and prices to keep rising": 1795670269,
-  "fed beige book shows moderate growth uptick in wage pressures": 1795670269,
-  "metals rout deepens as ai fed worries fuel bearish sentiment": 1795670269,
-  "there s still no substitute for 10 15 gold allocation in investor portfolios ray dalio": 1795670269,
-  "giá vàng thế giới tăng trở lại sau khi mất mốc 3 500 usd": 1795670269,
-  "turkey gold mine hit by landslide restarts after two year halt": 1795670269,
   "did we get a bottom in gold and silver prices": 1795707221,
   "gold slips silver steadies as fed rate hike expectations persist in holiday trading kitco ": 1795707221,
   "khách gửi tiết kiệm vikki digital bank nhận giải 10 lượng vàng sjc": 1795707221,
@@ -157,15 +137,23 @@
   "wsj dollar index rises 0 42 this week to 98 75": 1795907670,
   "snwgf snowline gold corp profile": 1795907670,
   "bản tin nông sản hôm nay 29 11 giá lúa gạo ít biến động giá cà phê tiếp tục tăng": 1795924346,
-  "daily:🥇 Vàng:2026-11-29": 1795924346
+  "daily:🥇 Vàng:2026-11-29": 1795924346,
+  "gold bonds toothpaste everything is an ai trade now": 1795956738,
+  "gold futures give back gains following nvidia driven rally": 1795956738,
+  "agricultural products today november 29 coffee prices rebound after a week of deep price s": 1795956738,
+  "nông sản hôm nay 29 11 giá cà phê bật tăng sau tuần trượt giá sâu": 1795956738,
+  "treasury yields fall as anthropic fails to sustain risk appetite": 1795956738,
+  "dragon gold mining limited 1712 hk stock price latest news": 1795956738,
+  "nv gold corp nvglf pk stock price latest news": 1795956738
  },
  "usd": {
   "2026-11-25T08:30:00-05:00": {
    "done": 1795618027
-  }
+  },
+  "2026-12-04T08:30:00-05:00": {}
  },
  "cal": {
-  "fetched": 1795943277.9119737,
+  "fetched": 1795956740.5418427,
   "events": [
    {
     "title": "Average Hourly Earnings m/m",
