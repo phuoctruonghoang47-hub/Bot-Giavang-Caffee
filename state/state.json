@@ -16,19 +16,6 @@
  },
  "alert_ref_gold": 3702.5,
  "seen": {
-  "gold steadies as fed rate path and ai stocks frame volatile week": 1795738497,
-  "gold slips silver gains as fed rate hike expectations persist in holiday trading kitco pm ": 1795738497,
-  "china railway resources group plans 600 million investment in zimbabwe gold mines": 1795738497,
-  "india s central bank repatriates another 60 tonnes of gold in 2026 as share of fx reserves": 1795738497,
-  "precious metals prices canada gold silver platinum palladium rhodium in cad": 1795738497,
-  "daily:☕ Cà phê:2026-11-27": 1795738497,
-  "canadian dollar edges lower as investors await key gdp data": 1795738497,
-  "gold edges lower as us inflation data fuels bets for rate hikes": 1795738497,
-  "gold s rebound shows markets fear recession and doubt fed rate follow through stonex s sta": 1795738497,
-  "congo gold trader plans two refineries with 68 ton capacity": 1795738497,
-  "gold s thanksgiving support offers a glimmer of hope for battered bulls analysts": 1795738497,
-  "bitcoin recovers from 57 000 as gold still waits for a momentum turn": 1795738497,
-  "a fed tightening to allow subsequent loosening": 1795738497,
   "u s dollar little changed near recent high": 1795769642,
   "vàng thế giới phục hồi mạnh vàng miếng sjc tăng 1 5 triệu đồng trong vài giờ": 1795769642,
   "coffee prices fall to 70 000 vnd kg": 1795769642,
@@ -128,7 +115,16 @@
   "daily:🥇 Vàng:2026-11-30": 1795986338,
   "bond traders look to jobs data for clues on fed s rate hike path": 1795986338,
   "daily:☕ Cà phê:2026-11-30": 1795986338,
-  "u s treasury yields climb as nvidia reinstates jensen huang as ceo": 1795986338
+  "u s treasury yields climb as nvidia reinstates jensen huang as ceo": 1795986338,
+  "robusta trong tuần nối tiếp đà tăng giá cà phê trở lại mốc 3 000 usd tấn": 1796007002,
+  "giá vàng miếng sjc giao dịch quanh mức 136 triệu đồng mỗi lượng": 1796007002,
+  "dollar hovers near 20 month high on ai rally hawkish fed bets": 1796007002,
+  "giới phân tích giữ quan điểm thận trọng dù giá vàng giữ đà phục hồi mạnh": 1796007002,
+  "gold s rebound likely to remain uneven": 1796007002,
+  "bản tin nông sản hôm nay 30 11 giá cà phê và hồ tiêu đồng loạt tăng": 1796007002,
+  "u s dollar seen supported unless jobs data cools": 1796007002,
+  "watch half point fed hike priced in ubp s casanova": 1796007002,
+  "galiano gold inc gau p stock price latest news": 1796007002
  },
  "usd": {
   "2026-11-25T08:30:00-05:00": {
@@ -137,7 +133,7 @@
   "2026-12-04T08:30:00-05:00": {}
  },
  "cal": {
-  "fetched": 1795975544.286172,
+  "fetched": 1796007004.3411067,
   "events": [
    {
     "title": "Average Hourly Earnings m/m",
