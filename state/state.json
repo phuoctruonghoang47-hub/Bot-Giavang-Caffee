@@ -1,18 +1,18 @@
 {
  "last_prices": {
-  "world_gold": 3628.2,
-  "world_gold_vnd": 113667489.97976972,
+  "world_gold": 3686.1,
+  "world_gold_vnd": 115481432.89080788,
   "domestic": {
    "Vàng miếng SJC": [
-    130800000,
-    135300000
+    130400000,
+    134900000
    ],
    "Nhẫn trơn PNJ 999.9": [
-    125400000,
-    131600000
+    124800000,
+    131000000
    ]
   },
-  "coffee": 73900
+  "coffee": 73400
  },
  "alert_ref_gold": 3640.6,
  "seen": {
@@ -169,7 +169,7 @@
   "2026-12-04T08:30:00-05:00": {}
  },
  "cal": {
-  "fetched": 1796231515.0786104,
+  "fetched": 1796252851.842125,
   "events": [
    {
     "title": "Average Hourly Earnings m/m",
