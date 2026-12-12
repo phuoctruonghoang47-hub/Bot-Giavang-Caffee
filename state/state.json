@@ -1,18 +1,18 @@
 {
  "last_prices": {
-  "world_gold": 3732.4,
-  "world_gold_vnd": 117381958.56612404,
+  "world_gold": 3743.7,
+  "world_gold_vnd": 117737337.44614686,
   "domestic": {
    "Vàng miếng SJC": [
-    131300000,
-    135300000
+    132000000,
+    136000000
    ],
    "Nhẫn trơn PNJ 999.9": [
-    127000000,
-    132000000
+    129000000,
+    134000000
    ]
   },
-  "coffee": 70900
+  "coffee": 69800
  },
  "alert_ref_gold": 3743.7,
  "seen": {
@@ -303,7 +303,7 @@
   }
  },
  "cal": {
-  "fetched": 1797062337.230985,
+  "fetched": 1797090870.8888566,
   "events": [
    {
     "title": "Federal Funds Rate",
