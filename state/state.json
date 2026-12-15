@@ -1,18 +1,18 @@
 {
  "last_prices": {
-  "world_gold": 3689.0,
-  "world_gold_vnd": 115816907.64551441,
+  "world_gold": 3730.8,
+  "world_gold_vnd": 117151717.42472212,
   "domestic": {
    "Vàng miếng SJC": [
     131500000,
     135500000
    ],
    "Nhẫn trơn PNJ 999.9": [
-    127000000,
-    132000000
+    126000000,
+    131000000
    ]
   },
-  "coffee": 70100
+  "coffee": 69900
  },
  "alert_ref_gold": 3682.6,
  "seen": {
@@ -153,7 +153,7 @@
   "2026-12-16T08:30:00-05:00": {}
  },
  "cal": {
-  "fetched": 1797344191.2483184,
+  "fetched": 1797367419.8340664,
   "events": [
    {
     "title": "Core PPI m/m",
