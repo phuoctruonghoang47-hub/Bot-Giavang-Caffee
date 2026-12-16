@@ -14,17 +14,8 @@
   },
   "coffee": 70000
  },
- "alert_ref_gold": 3682.6,
+ "alert_ref_gold": 3640.0,
  "seen": {
-  "markets are freaking out and that s fine with kevin warsh": 1797160366,
-  "agricultural products today december 13 coffee prices fall sharply pepper prices rise shar": 1797160366,
-  "nông sản hôm nay 13 12 giá cà phê giảm sâu hồ tiêu tăng mạnh": 1797160366,
-  "những lời tiên tri của baba vanga về năm 2027 bệnh lạ tạo ra siêu nhân giá vàng tăng vọt": 1797160366,
-  "thấp thỏm theo giá vàng": 1797160366,
-  "nên mua vàng lúc này hay chờ giá giảm thêm": 1797160366,
-  "vườn cà phê lên số hạt robusta có hộ chiếu đi xa": 1797160366,
-  "bản tin nông sản hôm nay 13 12 giá cà phê giảm giá tiêu ổn định giá gạo tăng nhẹ": 1797160366,
-  "the wsj dollar index rises 0 46 this week to 99 96": 1797160366,
   "bản tin nông sản hôm nay 14 12 giá cà phê tiếp tục giảm": 1797215705,
   "giá usd hôm nay 14 12 2026 tỷ giá trung tâm lần đầu vượt 25 700 đồng": 1797215705,
   "daily:☕ Cà phê:2026-12-14": 1797215705,
@@ -166,7 +157,27 @@
   "giá mua bán vàng miếng sjc lại sụt về đáy trong 3 tuần": 1797404711,
   "đồng usd lên mức cao nhất trong hơn một năm": 1797404711,
   "endeavour mining expands burkina faso gold mine resources with new discovery": 1797404711,
-  "agricultural products today december 15th coffee prices lose momentum": 1797404711
+  "agricultural products today december 15th coffee prices lose momentum": 1797404711,
+  "daily:☕ Cà phê:2026-12-17": 1797444700,
+  "the fed s new headache cooling a boom without triggering a bust": 1797444700,
+  "wall st inches up in choppy trade as ai rebound wobbles fed hike bets linger": 1797444700,
+  "arabica coffee falls as supply concerns ease": 1797444700,
+  "gold dips to two week low as dollar yields rise fed hike concerns loom": 1797444700,
+  "top fed official warns of threat to financial stability from ai boom": 1797444700,
+  "gold steadies as traders weigh lower oil and sticky us inflation": 1797444700,
+  "warsh s go to us labor market gauge turns heads on wall street": 1797444700,
+  "euro falls sharply on stronger dollar softer eurozone pmi data": 1797444700,
+  "bank indonesia tightens again as fed rates dollar pressure rupiah": 1797444700,
+  "ten year bund yield pulls lower euro hits 21 month low vs dollar after german pmi data": 1797444700,
+  "giá vàng pnj tiếp tục gây sốc": 1797444700,
+  "giá vàng nhẫn 4 số 9 đồng loạt giảm giá": 1797444700,
+  "du học kỳ xuân 2027 tận dụng nhịp giảm tỷ giá cùng vib": 1797444700,
+  "agricultural products today 16 12 coffee prices adjusted up pepper prices fall": 1797444700,
+  "world s largest gold mine set to grow even bigger": 1797444700,
+  "gold falls on firm dollar as sticky inflation keeps interest rates in focus": 1797444700,
+  "ice coffee warehouse stocks stable at 2 162 122 bags september 9": 1797444700,
+  "dollar scales new heights before economic data swedish crown slides": 1797444700,
+  "giá vàng trong nước đi ngang tỷ giá tại ngân hàng thương mại giảm mạnh": 1797444700
  },
  "usd": {
   "2026-12-09T14:00:00-05:00": {
@@ -182,10 +193,12 @@
   "2026-12-15T08:30:00-05:00": {
    "done": 1797344191
   },
-  "2026-12-16T08:30:00-05:00": {}
+  "2026-12-16T08:30:00-05:00": {
+   "done": 1797444701
+  }
  },
  "cal": {
-  "fetched": 1797425076.9798794,
+  "fetched": 1797444701.9842205,
   "events": [
    {
     "title": "Core PPI m/m",
