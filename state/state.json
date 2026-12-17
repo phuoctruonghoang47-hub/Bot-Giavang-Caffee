@@ -16,21 +16,6 @@
  },
  "alert_ref_gold": 3681.0,
  "seen": {
-  "bản tin nông sản hôm nay 14 12 giá cà phê tiếp tục giảm": 1797215705,
-  "giá usd hôm nay 14 12 2026 tỷ giá trung tâm lần đầu vượt 25 700 đồng": 1797215705,
-  "daily:☕ Cà phê:2026-12-14": 1797215705,
-  "gold holds steady with inflation data in focus": 1797215705,
-  "dollar firms as traders await slew of key central bank decisions": 1797215705,
-  "calls to sell america give way to global rush into the dollar": 1797215705,
-  "gold ticks up as markets weigh rate headwinds against haven flows": 1797215705,
-  "nghịch lý lớn nhất của giá vàng": 1797215705,
-  "daily:🥇 Vàng:2026-12-14": 1797215705,
-  "fed s kashkari says he is not seeing signs ai industry is a bubble": 1797215705,
-  "the fed s inflation fight": 1797215705,
-  "fed s kashkari says officials will work to bring down inflation": 1797215705,
-  "tỷ giá usd vnd hạ nhiệt thêm 3 ngân hàng giảm lãi suất huy động": 1797215705,
-  "lan truyền lời tiên tri về năm 2027 của baba vanga dịch bệnh bí ẩn giá vàng tăng vọt": 1797215705,
-  "zijin gold international co ltd 6lu f stock price latest news": 1797215705,
   "risk of correction in dollar seems to be growing": 1797272402,
   "a resurgent dollar offers no letup for african currencies": 1797272402,
   "coffee prices pressured by adequate brazilian rainfall last week": 1797272402,
@@ -203,7 +188,25 @@
   "rupee trips on dollar rally extends gains against euro pound": 1797467263,
   "gold price sees solid selling pressure follow flat retail sales numbers": 1797467263,
   "fed survey shows cfos expect higher inflation in 2027": 1797467263,
-  "giá usd hôm nay 16 12 2026 tăng mạnh khi tỷ giá trung tâm lập đỉnh mới": 1797467263
+  "giá usd hôm nay 16 12 2026 tăng mạnh khi tỷ giá trung tâm lập đỉnh mới": 1797467263,
+  "tỷ giá trung tâm lên cao kỷ lục": 1797488567,
+  "gold rebounds from two week low as markets assess fed rate outlook": 1797488567,
+  "giá vàng đi ngang tỷ giá trung tâm cao nhất từ trước tới nay": 1797488567,
+  "u s treasury yields steady": 1797488567,
+  "rupee set to retreat on fed driven dollar rally higher oil": 1797488567,
+  "tỷ giá tại các ngân hàng thương mại tăng mạnh vàng sjc đi ngang": 1797488567,
+  "arabica futures lower on beneficial brazilian rains": 1797488567,
+  "dollar jumps to highest since trump s 2025 tariffs unveiled": 1797488567,
+  "u s treasury yields rise following flurry of economic data eurozone yields mixed": 1797488567,
+  "dollar scales new highs on hawkish fed projections fresh us data": 1797488567,
+  "lower gasoline prices curb us retail sales but consumer spending remains resilient": 1797488567,
+  "the fed is tightening into a slowdown says cibc capital markets chris harvey": 1797488567,
+  "gold futures fall as u s dollar gains yields tick up": 1797488567,
+  "ubs forecast sees gold back above 5 500 oz in 2027 if ai bet fails and economy falters": 1797488567,
+  "the dollar is on an ai fueled bull run": 1797488567,
+  "canadian dollar nov 2028 futures prices and news cdx28": 1797488567,
+  "top federal reserve official warns of threat to financial stability from ai boom": 1797488567,
+  "why australia s central bank just sold half of its gold reserves": 1797488567
  },
  "usd": {
   "2026-12-09T14:00:00-05:00": {
@@ -224,7 +227,7 @@
   }
  },
  "cal": {
-  "fetched": 1797467264.8729165,
+  "fetched": 1797488569.4579802,
   "events": [
    {
     "title": "Core PPI m/m",
