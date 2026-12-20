@@ -16,24 +16,6 @@
  },
  "alert_ref_gold": 3657.1,
  "seen": {
-  "tỷ giá trung tâm lên cao kỷ lục": 1797488567,
-  "gold rebounds from two week low as markets assess fed rate outlook": 1797488567,
-  "giá vàng đi ngang tỷ giá trung tâm cao nhất từ trước tới nay": 1797488567,
-  "u s treasury yields steady": 1797488567,
-  "rupee set to retreat on fed driven dollar rally higher oil": 1797488567,
-  "tỷ giá tại các ngân hàng thương mại tăng mạnh vàng sjc đi ngang": 1797488567,
-  "arabica futures lower on beneficial brazilian rains": 1797488567,
-  "dollar jumps to highest since trump s 2025 tariffs unveiled": 1797488567,
-  "u s treasury yields rise following flurry of economic data eurozone yields mixed": 1797488567,
-  "dollar scales new highs on hawkish fed projections fresh us data": 1797488567,
-  "lower gasoline prices curb us retail sales but consumer spending remains resilient": 1797488567,
-  "the fed is tightening into a slowdown says cibc capital markets chris harvey": 1797488567,
-  "gold futures fall as u s dollar gains yields tick up": 1797488567,
-  "ubs forecast sees gold back above 5 500 oz in 2027 if ai bet fails and economy falters": 1797488567,
-  "the dollar is on an ai fueled bull run": 1797488567,
-  "canadian dollar nov 2028 futures prices and news cdx28": 1797488567,
-  "top federal reserve official warns of threat to financial stability from ai boom": 1797488567,
-  "why australia s central bank just sold half of its gold reserves": 1797488567,
   "will warsh backstop the market": 1797514588,
   "doanh nghiệp mỹ có thể tăng mạnh giá hàng hóa trong năm 2027 gây áp lực lớn lên fed": 1797514588,
   "gold gains as dollar weakens fed rate concerns linger": 1797514588,
@@ -230,7 +212,16 @@
   "katie heazlett lion copper and gold corp profile and biography": 1797736424,
   "beauce gold fields inc bgfgf pk stock price latest news": 1797736424,
   "osisko gold group inc ogg stock price today the wall street journal": 1797736424,
-  "e micro gold oct 2028 futures prices and news mgcv28": 1797736424
+  "e micro gold oct 2028 futures prices and news mgcv28": 1797736424,
+  "hai lần tăng lãi suất vẫn chưa đủ fed đứng trước nguy cơ lạm phát bám rễ trong nền kinh tế": 1797759487,
+  "gold spot multi contributor xau x stock price latest news": 1797759487,
+  "themes gold miners etf aumi o stock price latest news": 1797759487,
+  "klondike gold corp kdkgf pk stock price latest news": 1797759487,
+  "jasper mowatt great thunder gold corp profile and biography": 1797759487,
+  "gold royalty corp groy n stock price latest news": 1797759487,
+  "peregrine gold ltd 9va f stock price latest news": 1797759487,
+  "eminent gold corp emgdf pk stock price latest news": 1797759487,
+  "zijin gold international co ltd zjngf pk stock price latest news": 1797759487
  },
  "usd": {
   "2026-12-15T08:30:00-05:00": {
@@ -238,7 +229,8 @@
   },
   "2026-12-16T08:30:00-05:00": {
    "done": 1797444701
-  }
+  },
+  "2026-12-23T08:30:00-05:00": {}
  },
  "cal": {
   "fetched": 1797749614.887481,
