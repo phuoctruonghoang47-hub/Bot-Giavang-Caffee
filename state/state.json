@@ -1,18 +1,18 @@
 {
  "last_prices": {
-  "world_gold": 3677.9,
-  "world_gold_vnd": 115490592.23662096,
+  "world_gold": 3669.3,
+  "world_gold_vnd": 115220541.63893344,
   "domestic": {
    "Vàng miếng SJC": [
     131500000,
     135500000
    ],
    "Nhẫn trơn PNJ 999.9": [
-    125500000,
-    130000000
+    127000000,
+    131500000
    ]
   },
-  "coffee": 72400
+  "coffee": 72700
  },
  "alert_ref_gold": 3657.1,
  "seen": {
@@ -209,7 +209,7 @@
   "2026-12-23T08:30:00-05:00": {}
  },
  "cal": {
-  "fetched": 1797807609.184354,
+  "fetched": 1797838816.169343,
   "events": [
    {
     "title": "Core PCE Price Index m/m",
