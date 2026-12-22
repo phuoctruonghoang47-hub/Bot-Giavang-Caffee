@@ -14,17 +14,8 @@
   },
   "coffee": 72700
  },
- "alert_ref_gold": 3657.1,
+ "alert_ref_gold": 3609.9,
  "seen": {
-  "daily:🥇 Vàng:2026-12-19": 1797645311,
-  "bản tin nông sản hôm nay 19 12 giá cà phê tăng": 1797645311,
-  "trump renews wish to fire fed s lisa cook with report due soon": 1797645311,
-  "vì sao tỷ giá tăng nhanh": 1797645311,
-  "trump says he wants fed s cook out as hassett prepares report": 1797645311,
-  "gold and silver slide as u s dollar rebounds and wall street extends rally kitco pm report": 1797645311,
-  "gold could return to 5 000 in 2027 as pent up demand is unleashed everbank s gaffney": 1797645311,
-  "most of the fed speak this week pointed to higher rates says steve liesman": 1797645311,
-  "coffee prices rise sharply vietnam aims for record production": 1797645311,
   "nông sản hôm nay 19 12 giá cà phê tăng 3 ngày liên tiếp": 1797664760,
   "giá vàng thế giới giảm tuần thứ hai liên tiếp": 1797664760,
   "dư 5 triệu đồng mỗi tháng nên mua vàng hay gửi tiết kiệm": 1797664760,
@@ -197,7 +188,22 @@
   "tag indian gold etfs": 1797900928,
   "euro could struggle against dollar due to strong u s economy": 1797900928,
   "gold falls on hawkish fed rate outlook ahead of us inflation data": 1797900928,
-  "gold slips to near three week low as rate hike bets lift yields": 1797900928
+  "gold slips to near three week low as rate hike bets lift yields": 1797900928,
+  "doanh nghiệp xuất khẩu cà phê dẫn đầu việt nam nhận bằng khen của bộ công thương": 1797923679,
+  "gold hits near three week low us inflation data in focus": 1797923679,
+  "dollar steadies ahead of key us inflation reading": 1797923679,
+  "gold extends loss as rally in crude oil revives inflation risks": 1797923679,
+  "nông sản hôm nay 22 12 giá cà phê hồ tiêu đồng loạt nâng giá": 1797923679,
+  "gold faces near term headwinds but long term support intact": 1797923679,
+  "coffee day enterprises ltd code ns stock price latest news": 1797923679,
+  "singapore dollar consolidates ahead of key u s data": 1797923679,
+  "an emirati firm with trump family ties wanted a venezuela gold mine the white house s help": 1797923679,
+  "fast money traders talk what s ahead for the federal reserve in 2027": 1797923679,
+  "gold will reach 4 500 oz silver 54 oz by q4 2027 as markets price in fed easing ing": 1797923679,
+  "daily:☕ Cà phê:2026-12-22": 1797923679,
+  "westrock coffee co west zy stock price latest news": 1797923679,
+  "gold futures settle lower as yields rise": 1797923679,
+  "openai anthropic float selling access to unreleased models in multi million dollar deals a": 1797923679
  },
  "usd": {
   "2026-12-15T08:30:00-05:00": {
@@ -209,7 +215,7 @@
   "2026-12-23T08:30:00-05:00": {}
  },
  "cal": {
-  "fetched": 1797900929.7625146,
+  "fetched": 1797923680.7659755,
   "events": [
    {
     "title": "Core PCE Price Index m/m",
