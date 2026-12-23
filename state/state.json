@@ -16,15 +16,6 @@
  },
  "alert_ref_gold": 3609.9,
  "seen": {
-  "hai lần tăng lãi suất vẫn chưa đủ fed đứng trước nguy cơ lạm phát bám rễ trong nền kinh tế": 1797759487,
-  "gold spot multi contributor xau x stock price latest news": 1797759487,
-  "themes gold miners etf aumi o stock price latest news": 1797759487,
-  "klondike gold corp kdkgf pk stock price latest news": 1797759487,
-  "jasper mowatt great thunder gold corp profile and biography": 1797759487,
-  "gold royalty corp groy n stock price latest news": 1797759487,
-  "peregrine gold ltd 9va f stock price latest news": 1797759487,
-  "eminent gold corp emgdf pk stock price latest news": 1797759487,
-  "zijin gold international co ltd zjngf pk stock price latest news": 1797759487,
   "giá vàng trải qua năm 2026 đầy sóng gió người mua đỉnh lỗ lãi thế nào": 1797780631,
   "giá vàng dự kiến khó tăng trước kỳ nghỉ lễ cuối năm": 1797780631,
   "giá vàng giảm tuần thứ 2 liên tiếp rời xa ngưỡng 3 700 usd ounce": 1797780631,
@@ -196,19 +187,35 @@
   "gold and silver fell from record highs will prices rebound in 2027": 1798009208,
   "westrock coffee co west o stock price latest news": 1798009208,
   "luckin coffee inc 0a6u l stock price latest news": 1798009208,
-  "black rock coffee bar inc brcb oq stock price latest news": 1798009208
+  "black rock coffee bar inc brcb oq stock price latest news": 1798009208,
+  "sticky us inflation keeps fed on track for 2027 rate hikes": 1798037066,
+  "spot gold at 3 582 oz after u s weekly jobless claims hold at 181k": 1798037066,
+  "gold falls below 3 580 silver sheds nearly 2 as u s q3 gdp holds at 4 3 kitco am report": 1798037066,
+  "us consumer spending picks up core pce inflation rises 0 2": 1798037066,
+  "spot gold slips below 3 600 oz as u s core pce rises 0 2 in november final gdp rises 4 3 i": 1798037066,
+  "treasuries steady as traders await release of pce inflation data": 1798037066,
+  "agricultural products today december 23 coffee prices extend the series of price increases": 1798037066,
+  "nông sản hôm nay 23 12 giá cà phê nối dài chuỗi ngày nâng giá": 1798037066,
+  "vì sao mua bán vàng từ 5 triệu đồng không được dùng tiền mặt": 1798037066,
+  "dollar may wrong foot bears again in 2027 investors say": 1798037066,
+  "giá cà phê robusta tăng 6 phiên liên tiếp nguồn cung việt nam dự báo lập kỷ lục": 1798037066,
+  "gold holds ground as markets await u s inflation data": 1798037066,
+  "sáng 23 12 tỷ giá trung tâm và giá usd tại các ngân hàng đều giảm": 1798037066,
+  "giá vàng trong nước đồng loạt đi ngang sjc giữ ngưỡng 134 5 triệu đồng": 1798037066,
+  "giá vàng có thể lên 5 000 usd ounce trong năm 2027 dù fed chưa giảm lãi suất": 1798037066,
+  "arabica coffee futures open interest down 3 417 contracts march 25": 1798037066,
+  "wsj dollar index rises 0 69 this week to 100 65": 1798037066
  },
  "usd": {
-  "2026-12-15T08:30:00-05:00": {
-   "done": 1797344191
-  },
   "2026-12-16T08:30:00-05:00": {
    "done": 1797444701
   },
-  "2026-12-23T08:30:00-05:00": {}
+  "2026-12-23T08:30:00-05:00": {
+   "done": 1798037068
+  }
  },
  "cal": {
-  "fetched": 1798009211.102912,
+  "fetched": 1798037068.4108634,
   "events": [
    {
     "title": "Core PCE Price Index m/m",
