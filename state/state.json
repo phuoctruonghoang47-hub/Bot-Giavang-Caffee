@@ -16,28 +16,6 @@
  },
  "alert_ref_gold": 3609.9,
  "seen": {
-  "giá vàng trải qua năm 2026 đầy sóng gió người mua đỉnh lỗ lãi thế nào": 1797780631,
-  "giá vàng dự kiến khó tăng trước kỳ nghỉ lễ cuối năm": 1797780631,
-  "giá vàng giảm tuần thứ 2 liên tiếp rời xa ngưỡng 3 700 usd ounce": 1797780631,
-  "gold futures bounce back as u s dollar relents": 1797780631,
-  "new york fed s williams further tightening will likely be appropriate next year": 1797780631,
-  "randy dumas ritoch powell associates inc profile and biography": 1797780631,
-  "q gold resources ltd qgr v stock price latest news": 1797780631,
-  "carlin gold corp cgd v stock price latest news": 1797780631,
-  "american sierra gold corp amnp pk stock price latest news": 1797780631,
-  "roscan gold corp ros v stock price latest news": 1797780631,
-  "cindy powell gulf coast therapy associates inc profile and biography": 1797780631,
-  "ernesto aguilar ritoch powell associates inc profile and biography": 1797780631,
-  "jzr gold inc jzr v stock price latest news": 1797780631,
-  "db gold double long etn exp 15 feb 2038 dgp n stock price latest news": 1797780631,
-  "element79 gold corp elmgf pk stock price latest news": 1797780631,
-  "scorpio gold corporation sgld v stock price latest news": 1797780631,
-  "daily:☕ Cà phê:2026-12-21": 1797795039,
-  "nên đầu tư bao nhiêu vào vàng để có lãi tốt nhất": 1797795039,
-  "rush gold corp rgncf pk stock price latest news": 1797795039,
-  "slowing wage growth allows fed to take deep breath portfolio manager": 1797795039,
-  "senco gold ltd senc ns stock price latest news": 1797795039,
-  "blue jay gold corp jaygf pk stock price latest news": 1797795039,
   "opinion a federal reserve for main street": 1797807607,
   "daily:🥇 Vàng:2026-12-21": 1797807607,
   "lac gold ltd lac ax stock price latest news": 1797807607,
@@ -204,7 +182,24 @@
   "giá vàng trong nước đồng loạt đi ngang sjc giữ ngưỡng 134 5 triệu đồng": 1798037066,
   "giá vàng có thể lên 5 000 usd ounce trong năm 2027 dù fed chưa giảm lãi suất": 1798037066,
   "arabica coffee futures open interest down 3 417 contracts march 25": 1798037066,
-  "wsj dollar index rises 0 69 this week to 100 65": 1798037066
+  "wsj dollar index rises 0 69 this week to 100 65": 1798037066,
+  "us weekly jobless claims unchanged at historically low levels": 1798057382,
+  "coffee prices rally on dry brazil weather": 1798057382,
+  "gasoline tempers monthly us pce inflation but price pressures remain elevated": 1798057382,
+  "arabica coffee prices soar on dry weather in brazil": 1798057382,
+  "gold falls as us rate hike bets persist despite soft inflation data": 1798057382,
+  "core pce signals sticky inflation former cea chair jared bernstein": 1798057382,
+  "gold slips as pce inflation lands above expectations": 1798057382,
+  "u s jobless claims were unchanged last week": 1798057382,
+  "third quarter u s gdp grew in third estimate": 1798057382,
+  "core inflation accelerated to a three year high fed s preferred measure shows": 1798057382,
+  "gold price at 3 582 oz after u s durable goods surprise with 1 6 drop in november": 1798057382,
+  "gold holds steady ahead of key us inflation data": 1798057382,
+  "here are wednesday s biggest analyst calls apple anthropic spacex nvidia disney dollar gen": 1798057382,
+  "giá vàng đi ngang khi thị trường chờ số liệu lạm phát của mỹ": 1798057382,
+  "gold drops as u s data bolsters case for fed rate hikes": 1798057382,
+  "arabica coffee futures open interest up 5 140 contracts march 4": 1798057382,
+  "jde peet s to significantly expand its aluminum coffee capsule production capacity": 1798057382
  },
  "usd": {
   "2026-12-16T08:30:00-05:00": {
@@ -215,7 +210,7 @@
   }
  },
  "cal": {
-  "fetched": 1798037068.4108634,
+  "fetched": 1798057383.9796064,
   "events": [
    {
     "title": "Core PCE Price Index m/m",
