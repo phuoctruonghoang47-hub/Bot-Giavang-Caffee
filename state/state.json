@@ -16,14 +16,6 @@
  },
  "alert_ref_gold": 3609.9,
  "seen": {
-  "giá bán vàng nhẫn 9999 mất tới 2 triệu đồng lượng trong tuần": 1797723683,
-  "fed to look beyond moderation in preferred inflation gauge": 1797723683,
-  "north america lithium and gold corp nalg pk stock price latest news": 1797723683,
-  "cambria gold mines inc camb v stock price latest news": 1797723683,
-  "hang seng gold etf 3170 hk stock price latest news": 1797723683,
-  "treasury yields fall as investors watch fedspeak": 1797723683,
-  "the wsj dollar index rises 0 34 to 100 30": 1797723683,
-  "cassiar gold corp cglcf pk stock price latest news": 1797723683,
   "daily:🥇 Vàng:2026-12-20": 1797736424,
   "iraq lures big oil fed to look beyond moderation more": 1797736424,
   "bản tin nông sản hôm nay 20 12 giá gạo giảm giá cà phê và hồ tiêu tăng mạnh": 1797736424,
@@ -185,7 +177,27 @@
   "watch why gold could rebound in 2027": 1797972997,
   "watch bofa s moynihan on spending ai fed policy regulation": 1797972997,
   "fed could be hiking rates into a recession market expert says": 1797972997,
-  "ishares gold bullion etf hedged cgl to stock price latest news": 1797972997
+  "ishares gold bullion etf hedged cgl to stock price latest news": 1797972997,
+  "gold ticks higher as key u s data loom": 1797987622,
+  "bản tin nông sản hôm nay 23 12 giá cà phê và hồ tiêu đồng loạt tăng": 1797987622,
+  "daily:🥇 Vàng:2026-12-23": 1797987622,
+  "powell industries inc powl financials the wall street journal": 1797987622,
+  "kevin warsh": 1797987622,
+  "gold and silver prices decline for third straight session as investors brace for key pce d": 1797987622,
+  "gold finder resources ltd gld v stock price latest news": 1797987622,
+  "gemdale gold inc gemg v stock price latest news": 1797987622,
+  "greenheart gold inc ghrtf stock price today the wall street journal": 1797987622,
+  "dollar on track for best year since 2015": 1797987622,
+  "s p 500 is bullish gold is bearish unless they violate formations for 12 21 26": 1797987622,
+  "canadian dollar hits 11 day high as middle east attacks boost oil prices": 1797987622,
+  "quality coffee products company limited": 1797987622,
+  "spot gold price reclaims 3 600 oz after consumer confidence falls to 92 2": 1797987622,
+  "microsectors gold 3x leveraged etn": 1797987622,
+  "guskin gold corp gkin pk stock price latest news": 1797987622,
+  "arabica coffee futures open interest up 3 402 contracts april 26": 1797987622,
+  "wisdomtree efficient gold plus gold miners str fd gdmn n stock price latest news": 1797987622,
+  "dollar slips ahead of u s inflation data due out wednesday": 1797987622,
+  "viva gold corp vau v stock price latest news": 1797987622
  },
  "usd": {
   "2026-12-15T08:30:00-05:00": {
@@ -197,7 +209,7 @@
   "2026-12-23T08:30:00-05:00": {}
  },
  "cal": {
-  "fetched": 1797972999.4118483,
+  "fetched": 1797987624.0236893,
   "events": [
    {
     "title": "Core PCE Price Index m/m",
