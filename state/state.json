@@ -16,11 +16,6 @@
  },
  "alert_ref_gold": 3609.9,
  "seen": {
-  "opinion a federal reserve for main street": 1797807607,
-  "daily:🥇 Vàng:2026-12-21": 1797807607,
-  "lac gold ltd lac ax stock price latest news": 1797807607,
-  "ice coffee warehouse stocks down 2 550 bags at 1 733 624 bags february 19": 1797807607,
-  "swisscanto ch gold etf ea eur etf 4753352 s stock price latest news": 1797807607,
   "dollar off highs but supported as traders prepare to stand down for holidays": 1797818193,
   "gold rises on improving sentiment": 1797818193,
   "bản tin nông sản hôm nay 21 12 giá cà phê tại tây nguyên đi ngang": 1797818193,
@@ -199,7 +194,22 @@
   "giá vàng đi ngang khi thị trường chờ số liệu lạm phát của mỹ": 1798057382,
   "gold drops as u s data bolsters case for fed rate hikes": 1798057382,
   "arabica coffee futures open interest up 5 140 contracts march 4": 1798057382,
-  "jde peet s to significantly expand its aluminum coffee capsule production capacity": 1798057382
+  "jde peet s to significantly expand its aluminum coffee capsule production capacity": 1798057382,
+  "bản tin nông sản hôm nay 24 12 giá cà phê thế giới tăng giảm trái chiều": 1798072609,
+  "gold holds gain as inflation data offers clues to fed rate path": 1798072609,
+  "giá vàng sẽ lội ngược dòng trong năm 2027": 1798072609,
+  "thước đo lạm phát quan trọng lập kỷ lục 3 năm fed sẽ tiếp tục tăng lãi suất trong năm 2027": 1798072609,
+  "wall street gains oil dips after us inflation report": 1798072609,
+  "canadian dollar dips as slower economy supports rate hike pause": 1798072609,
+  "gold holds three day drop as higher oil fans inflation risks": 1798072609,
+  "gold will rally on currency debasement silver set to outperform pgm prices could rebound o": 1798072609,
+  "phát hiện nhẫn vàng hàng trăm năm tuổi trong vườn trị giá gần 500 triệu đồng": 1798072609,
+  "deadly bolivian floods trap 34 gold miners": 1798072609,
+  "the price of gold today dec 23 2026 and the best places to buy": 1798072609,
+  "gold price dips to 3 574 oz as u s new home sales fall 11 1 in november": 1798072609,
+  "margin costs to tumble on fed rate bets in us clearing revamp": 1798072609,
+  "dollar rises after u s inflation data": 1798072609,
+  "fed overtightening could deepen global economic risks in 2027 bmi": 1798072609
  },
  "usd": {
   "2026-12-16T08:30:00-05:00": {
@@ -210,7 +220,7 @@
   }
  },
  "cal": {
-  "fetched": 1798057383.9796064,
+  "fetched": 1798072610.82539,
   "events": [
    {
     "title": "Core PCE Price Index m/m",
