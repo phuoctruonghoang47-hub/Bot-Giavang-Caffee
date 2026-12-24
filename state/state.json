@@ -14,16 +14,8 @@
   },
   "coffee": 73900
  },
- "alert_ref_gold": 3609.9,
+ "alert_ref_gold": 3671.9,
  "seen": {
-  "dollar off highs but supported as traders prepare to stand down for holidays": 1797818193,
-  "gold rises on improving sentiment": 1797818193,
-  "bản tin nông sản hôm nay 21 12 giá cà phê tại tây nguyên đi ngang": 1797818193,
-  "asian currencies consolidate but may be weighed by fed rate hike expectations": 1797818193,
-  "gold steadies as traders track higher dollar ahead of key data": 1797818193,
-  "generic gold corp ggcpf pk stock price latest news": 1797818193,
-  "ice coffee warehouse stocks stable at 2 164 372 bags september 17": 1797818193,
-  "rpx gold inc rdexf pk stock price latest news": 1797818193,
   "treasury yields hold steady as holiday shortened week begins": 1797841335,
   "sibanye stillwater to sell some gold assets to drdgold": 1797841335,
   "comex gold futures consolidating chart shows": 1797841335,
@@ -209,7 +201,24 @@
   "gold price dips to 3 574 oz as u s new home sales fall 11 1 in november": 1798072609,
   "margin costs to tumble on fed rate bets in us clearing revamp": 1798072609,
   "dollar rises after u s inflation data": 1798072609,
-  "fed overtightening could deepen global economic risks in 2027 bmi": 1798072609
+  "fed overtightening could deepen global economic risks in 2027 bmi": 1798072609,
+  "daily coffee report 12 22 26": 1798095481,
+  "gold heads for weekly dip as fed rate hike bets weigh": 1798095481,
+  "giá vàng bật tăng": 1798095481,
+  "indian shares subdued as us inflation data reinforces rate hike bets": 1798095481,
+  "bên trong ngành kinh doanh vàng mềm có giá 2 triệu đồng gram": 1798095481,
+  "giá cà phê bật tăng mạnh kỳ vọng chạm mốc 80 000 đồng kg": 1798095481,
+  "đừng chỉ nói về sản lượng cà phê robusta": 1798095481,
+  "giá vàng tăng sau báo cáo lạm phát mỹ spdr gold trust bán ròng": 1798095481,
+  "daily:🥇 Vàng:2026-12-24": 1798095481,
+  "giá vàng thế giới nhích tăng nhưng vẫn gần đáy 4 tuần do sức ép từ fed": 1798095481,
+  "ice coffee warehouse stocks down 20 145 bags at 1 417 060 bags august 11": 1798095481,
+  "coffee cooperatives purchased 6 more of coffee in colombia": 1798095481,
+  "giá vàng nhẫn pnj vì sao ở mức thấp": 1798095481,
+  "fed likely hikes in january and maybe march says j p morgan s kriti gupta": 1798095481,
+  "mufg sees us two year yield at 3 75 in 2027 on fed rate cuts": 1798095481,
+  "gold near one month low as us rate hike bets persist despite soft inflation data": 1798095481,
+  "dollar gains as inflation growth data back fed hike bets": 1798095481
  },
  "usd": {
   "2026-12-16T08:30:00-05:00": {
@@ -220,7 +229,7 @@
   }
  },
  "cal": {
-  "fetched": 1798072610.82539,
+  "fetched": 1798095483.5797884,
   "events": [
    {
     "title": "Core PCE Price Index m/m",
