@@ -16,23 +16,6 @@
  },
  "alert_ref_gold": 3671.9,
  "seen": {
-  "sticky us inflation keeps fed on track for 2027 rate hikes": 1798037066,
-  "spot gold at 3 582 oz after u s weekly jobless claims hold at 181k": 1798037066,
-  "gold falls below 3 580 silver sheds nearly 2 as u s q3 gdp holds at 4 3 kitco am report": 1798037066,
-  "us consumer spending picks up core pce inflation rises 0 2": 1798037066,
-  "spot gold slips below 3 600 oz as u s core pce rises 0 2 in november final gdp rises 4 3 i": 1798037066,
-  "treasuries steady as traders await release of pce inflation data": 1798037066,
-  "agricultural products today december 23 coffee prices extend the series of price increases": 1798037066,
-  "nông sản hôm nay 23 12 giá cà phê nối dài chuỗi ngày nâng giá": 1798037066,
-  "vì sao mua bán vàng từ 5 triệu đồng không được dùng tiền mặt": 1798037066,
-  "dollar may wrong foot bears again in 2027 investors say": 1798037066,
-  "giá cà phê robusta tăng 6 phiên liên tiếp nguồn cung việt nam dự báo lập kỷ lục": 1798037066,
-  "gold holds ground as markets await u s inflation data": 1798037066,
-  "sáng 23 12 tỷ giá trung tâm và giá usd tại các ngân hàng đều giảm": 1798037066,
-  "giá vàng trong nước đồng loạt đi ngang sjc giữ ngưỡng 134 5 triệu đồng": 1798037066,
-  "giá vàng có thể lên 5 000 usd ounce trong năm 2027 dù fed chưa giảm lãi suất": 1798037066,
-  "arabica coffee futures open interest down 3 417 contracts march 25": 1798037066,
-  "wsj dollar index rises 0 69 this week to 100 65": 1798037066,
   "us weekly jobless claims unchanged at historically low levels": 1798057382,
   "coffee prices rally on dry brazil weather": 1798057382,
   "gasoline tempers monthly us pce inflation but price pressures remain elevated": 1798057382,
@@ -243,7 +226,12 @@
   "reborn coffee inc rebn oq stock price latest news": 1798292046,
   "betashares global gold miners currency hedged etf mnrs ax stock price latest news": 1798292046,
   "neos gold high income etf iaui n stock price latest news": 1798292046,
-  "kalo gold corp kalo v stock price latest news": 1798292046
+  "kalo gold corp kalo v stock price latest news": 1798292046,
+  "daily:🥇 Vàng:2026-12-27": 1798310140,
+  "từ ngày mai 28 12 những người mua bán vàng miếng sjc sau cần lưu ý thay đổi quan trọng": 1798310140,
+  "giá vàng cuối tuần sjc bất động vàng nhẫn giảm giá": 1798310140,
+  "incomestkd 1x bitcoin 1x gold premium etf isbg n stock price latest news": 1798310140,
+  "corporate america s pricing habits pose a challenge for the fed the 10 point for dec 26": 1798310140
  },
  "usd": {
   "2026-12-23T08:30:00-05:00": {
@@ -251,7 +239,7 @@
   }
  },
  "cal": {
-  "fetched": 1798292048.8223813,
+  "fetched": 1798310142.0178812,
   "events": [
    {
     "title": "Core PCE Price Index m/m",
