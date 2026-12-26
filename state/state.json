@@ -16,26 +16,6 @@
  },
  "alert_ref_gold": 3671.9,
  "seen": {
-  "gold ticks higher as key u s data loom": 1797987622,
-  "bản tin nông sản hôm nay 23 12 giá cà phê và hồ tiêu đồng loạt tăng": 1797987622,
-  "daily:🥇 Vàng:2026-12-23": 1797987622,
-  "powell industries inc powl financials the wall street journal": 1797987622,
-  "kevin warsh": 1797987622,
-  "gold and silver prices decline for third straight session as investors brace for key pce d": 1797987622,
-  "gold finder resources ltd gld v stock price latest news": 1797987622,
-  "gemdale gold inc gemg v stock price latest news": 1797987622,
-  "greenheart gold inc ghrtf stock price today the wall street journal": 1797987622,
-  "dollar on track for best year since 2015": 1797987622,
-  "s p 500 is bullish gold is bearish unless they violate formations for 12 21 26": 1797987622,
-  "canadian dollar hits 11 day high as middle east attacks boost oil prices": 1797987622,
-  "quality coffee products company limited": 1797987622,
-  "spot gold price reclaims 3 600 oz after consumer confidence falls to 92 2": 1797987622,
-  "microsectors gold 3x leveraged etn": 1797987622,
-  "guskin gold corp gkin pk stock price latest news": 1797987622,
-  "arabica coffee futures open interest up 3 402 contracts april 26": 1797987622,
-  "wisdomtree efficient gold plus gold miners str fd gdmn n stock price latest news": 1797987622,
-  "dollar slips ahead of u s inflation data due out wednesday": 1797987622,
-  "viva gold corp vau v stock price latest news": 1797987622,
   "5 thách thức đối với các ngân hàng trung ương lớn trong năm 2027": 1798009208,
   "giá vàng có lội ngược dòng trong năm 2027": 1798009208,
   "gold muted as markets await us inflation data": 1798009208,
@@ -258,7 +238,18 @@
   "vaneck international investors gold fund i iniix o stock price latest news": 1798244611,
   "ice coffee warehouse stocks down 2 400 bags at 2 158 987 bags august 11": 1798244611,
   "strategy shares gold enhanced yield etf goly n stock price latest news": 1798244611,
-  "aya gold silver inc quebec aya o stock price latest news": 1798244611
+  "aya gold silver inc quebec aya o stock price latest news": 1798244611,
+  "giá vàng trên thị trường thế giới giảm tuần thứ ba liên tiếp": 1798266224,
+  "mua vàng nhẫn cần chú ý những gì": 1798266224,
+  "robusta đã chinh phục thế giới như thế nào": 1798266224,
+  "giá usd hôm nay 26 12 2026 ngân hàng giảm sâu đô la mỹ": 1798266224,
+  "arizona gold silver inc a9j0 d stock price latest news": 1798266224,
+  "q gold resources ltd qgldf pk stock price latest news": 1798266224,
+  "gold n futures mineral corp gftrf pk stock price latest news": 1798266224,
+  "vista gold corp vgz a stock price latest news": 1798266224,
+  "vaneck gold miners aud etf gdx ax stock price latest news": 1798266224,
+  "amex gold mining inc amxef pk stock price latest news": 1798266224,
+  "osisko gold group inc ogg stock price today the wall street journal": 1798266224
  },
  "usd": {
   "2026-12-23T08:30:00-05:00": {
@@ -266,7 +257,7 @@
   }
  },
  "cal": {
-  "fetched": 1798244612.9117296,
+  "fetched": 1798266229.8970256,
   "events": [
    {
     "title": "Core PCE Price Index m/m",
