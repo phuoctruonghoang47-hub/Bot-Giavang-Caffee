@@ -16,23 +16,6 @@
  },
  "alert_ref_gold": 3671.9,
  "seen": {
-  "us weekly jobless claims unchanged at historically low levels": 1798057382,
-  "coffee prices rally on dry brazil weather": 1798057382,
-  "gasoline tempers monthly us pce inflation but price pressures remain elevated": 1798057382,
-  "arabica coffee prices soar on dry weather in brazil": 1798057382,
-  "gold falls as us rate hike bets persist despite soft inflation data": 1798057382,
-  "core pce signals sticky inflation former cea chair jared bernstein": 1798057382,
-  "gold slips as pce inflation lands above expectations": 1798057382,
-  "u s jobless claims were unchanged last week": 1798057382,
-  "third quarter u s gdp grew in third estimate": 1798057382,
-  "core inflation accelerated to a three year high fed s preferred measure shows": 1798057382,
-  "gold price at 3 582 oz after u s durable goods surprise with 1 6 drop in november": 1798057382,
-  "gold holds steady ahead of key us inflation data": 1798057382,
-  "here are wednesday s biggest analyst calls apple anthropic spacex nvidia disney dollar gen": 1798057382,
-  "giá vàng đi ngang khi thị trường chờ số liệu lạm phát của mỹ": 1798057382,
-  "gold drops as u s data bolsters case for fed rate hikes": 1798057382,
-  "arabica coffee futures open interest up 5 140 contracts march 4": 1798057382,
-  "jde peet s to significantly expand its aluminum coffee capsule production capacity": 1798057382,
   "bản tin nông sản hôm nay 24 12 giá cà phê thế giới tăng giảm trái chiều": 1798072609,
   "gold holds gain as inflation data offers clues to fed rate path": 1798072609,
   "giá vàng sẽ lội ngược dòng trong năm 2027": 1798072609,
@@ -231,7 +214,9 @@
   "từ ngày mai 28 12 những người mua bán vàng miếng sjc sau cần lưu ý thay đổi quan trọng": 1798310140,
   "giá vàng cuối tuần sjc bất động vàng nhẫn giảm giá": 1798310140,
   "incomestkd 1x bitcoin 1x gold premium etf isbg n stock price latest news": 1798310140,
-  "corporate america s pricing habits pose a challenge for the fed the 10 point for dec 26": 1798310140
+  "corporate america s pricing habits pose a challenge for the fed the 10 point for dec 26": 1798310140,
+  "alma gold inc alglf pk stock price latest news": 1798324509,
+  "taurus gold corp targf pk stock price latest news": 1798324509
  },
  "usd": {
   "2026-12-23T08:30:00-05:00": {
@@ -239,7 +224,7 @@
   }
  },
  "cal": {
-  "fetched": 1798310142.0178812,
+  "fetched": 1798324511.2268085,
   "events": [
    {
     "title": "Core PCE Price Index m/m",
