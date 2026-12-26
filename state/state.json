@@ -16,25 +16,6 @@
  },
  "alert_ref_gold": 3671.9,
  "seen": {
-  "dollar slips ahead of pce inflation data": 1797972997,
-  "gold hits more than three week low as energy driven inflation fears lift yields": 1797972997,
-  "ample ice inventories undercut arabica coffee prices": 1797972997,
-  "arabica coffee turns lower on ample inventories": 1797972997,
-  "opinion how trump fed the nvidia scandal": 1797972997,
-  "precious metals prices canada gold silver platinum palladium rhodium in cad": 1797972997,
-  "gold price canada today live gold price in cad": 1797972997,
-  "federal reserve to deliver more tightening in first half of 2027": 1797972997,
-  "expect the fed to be one and done after january says jpmorgan s stephen parker": 1797972997,
-  "ice coffee warehouse stocks down 3 758 bags at 2 072 799 bags october 4": 1797972997,
-  "rupee logs worst drop in nearly three weeks troubled by outflows dollar": 1797972997,
-  "gold futures at lowest in nearly three weeks": 1797972997,
-  "gold hits more than three week low as oil driven inflation fears lift yields": 1797972997,
-  "powell max ltd pmax financials the wall street journal": 1797972997,
-  "dollar steadies ahead of this week s u s inflation data": 1797972997,
-  "watch why gold could rebound in 2027": 1797972997,
-  "watch bofa s moynihan on spending ai fed policy regulation": 1797972997,
-  "fed could be hiking rates into a recession market expert says": 1797972997,
-  "ishares gold bullion etf hedged cgl to stock price latest news": 1797972997,
   "gold ticks higher as key u s data loom": 1797987622,
   "bản tin nông sản hôm nay 23 12 giá cà phê và hồ tiêu đồng loạt tăng": 1797987622,
   "daily:🥇 Vàng:2026-12-23": 1797987622,
@@ -267,7 +248,17 @@
   "upside gold corp ugodf pk stock price latest news": 1798230424,
   "besra gold inc besaf pk stock price latest news": 1798230424,
   "wesdome gold mines ltd ontario 0voa l stock price latest news": 1798230424,
-  "direxion daily gold bull 2x etf ugld n stock price latest news": 1798230424
+  "direxion daily gold bull 2x etf ugld n stock price latest news": 1798230424,
+  "bản tin nông sản hôm nay 26 12 giá cà phê và hồ tiêu đồng loạt tăng": 1798244611,
+  "all american gold corp aagc pk stock price latest news": 1798244611,
+  "1911 gold corp aumbf pk stock price latest news": 1798244611,
+  "roscan gold corp 2oj mu stock price latest news": 1798244611,
+  "avino silver gold mines ltd asm to stock price latest news": 1798244611,
+  "seabridge gold inc sa stock price today the wall street journal": 1798244611,
+  "vaneck international investors gold fund i iniix o stock price latest news": 1798244611,
+  "ice coffee warehouse stocks down 2 400 bags at 2 158 987 bags august 11": 1798244611,
+  "strategy shares gold enhanced yield etf goly n stock price latest news": 1798244611,
+  "aya gold silver inc quebec aya o stock price latest news": 1798244611
  },
  "usd": {
   "2026-12-23T08:30:00-05:00": {
@@ -275,7 +266,7 @@
   }
  },
  "cal": {
-  "fetched": 1798230425.684964,
+  "fetched": 1798244612.9117296,
   "events": [
    {
     "title": "Core PCE Price Index m/m",
