@@ -16,21 +16,6 @@
  },
  "alert_ref_gold": 3671.9,
  "seen": {
-  "5 thách thức đối với các ngân hàng trung ương lớn trong năm 2027": 1798009208,
-  "giá vàng có lội ngược dòng trong năm 2027": 1798009208,
-  "gold muted as markets await us inflation data": 1798009208,
-  "daily:☕ Cà phê:2026-12-23": 1798009208,
-  "dollar holds just shy of 21 month high as traders eye inflation": 1798009208,
-  "robusta coffee prices increase for 6 consecutive sessions vietnam s supply is forecast to ": 1798009208,
-  "dollar steadies near 21 month high as u s inflation test looms": 1798009208,
-  "giá mua bán vàng miếng sjc ở vùng thấp nhất một tháng": 1798009208,
-  "giá vàng giảm xuống mức thấp nhất 3 tuần do lợi suất trái phiếu kho bạc mỹ tăng": 1798009208,
-  "gold price breaks 3 635 support but holds key fibonacci level": 1798009208,
-  "gold holds loss as rally in crude oil revives inflation risks": 1798009208,
-  "gold and silver fell from record highs will prices rebound in 2027": 1798009208,
-  "westrock coffee co west o stock price latest news": 1798009208,
-  "luckin coffee inc 0a6u l stock price latest news": 1798009208,
-  "black rock coffee bar inc brcb oq stock price latest news": 1798009208,
   "sticky us inflation keeps fed on track for 2027 rate hikes": 1798037066,
   "spot gold at 3 582 oz after u s weekly jobless claims hold at 181k": 1798037066,
   "gold falls below 3 580 silver sheds nearly 2 as u s q3 gdp holds at 4 3 kitco am report": 1798037066,
@@ -249,7 +234,16 @@
   "vista gold corp vgz a stock price latest news": 1798266224,
   "vaneck gold miners aud etf gdx ax stock price latest news": 1798266224,
   "amex gold mining inc amxef pk stock price latest news": 1798266224,
-  "osisko gold group inc ogg stock price today the wall street journal": 1798266224
+  "osisko gold group inc ogg stock price today the wall street journal": 1798266224,
+  "corporate america s pricing habits pose a challenge for the fed": 1798292046,
+  "daily:☕ Cà phê:2026-12-26": 1798292046,
+  "u s treasury yield spread narrows to two year low on prospect of more fed hikes": 1798292046,
+  "ice coffee c1 kcc1 stock price latest news": 1798292046,
+  "ishares s p tsx global gold index etf xgd to stock price latest news": 1798292046,
+  "reborn coffee inc rebn oq stock price latest news": 1798292046,
+  "betashares global gold miners currency hedged etf mnrs ax stock price latest news": 1798292046,
+  "neos gold high income etf iaui n stock price latest news": 1798292046,
+  "kalo gold corp kalo v stock price latest news": 1798292046
  },
  "usd": {
   "2026-12-23T08:30:00-05:00": {
@@ -257,7 +251,7 @@
   }
  },
  "cal": {
-  "fetched": 1798266229.8970256,
+  "fetched": 1798292048.8223813,
   "events": [
    {
     "title": "Core PCE Price Index m/m",
