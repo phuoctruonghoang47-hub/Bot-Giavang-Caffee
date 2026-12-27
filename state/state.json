@@ -16,21 +16,6 @@
  },
  "alert_ref_gold": 3671.9,
  "seen": {
-  "bản tin nông sản hôm nay 24 12 giá cà phê thế giới tăng giảm trái chiều": 1798072609,
-  "gold holds gain as inflation data offers clues to fed rate path": 1798072609,
-  "giá vàng sẽ lội ngược dòng trong năm 2027": 1798072609,
-  "thước đo lạm phát quan trọng lập kỷ lục 3 năm fed sẽ tiếp tục tăng lãi suất trong năm 2027": 1798072609,
-  "wall street gains oil dips after us inflation report": 1798072609,
-  "canadian dollar dips as slower economy supports rate hike pause": 1798072609,
-  "gold holds three day drop as higher oil fans inflation risks": 1798072609,
-  "gold will rally on currency debasement silver set to outperform pgm prices could rebound o": 1798072609,
-  "phát hiện nhẫn vàng hàng trăm năm tuổi trong vườn trị giá gần 500 triệu đồng": 1798072609,
-  "deadly bolivian floods trap 34 gold miners": 1798072609,
-  "the price of gold today dec 23 2026 and the best places to buy": 1798072609,
-  "gold price dips to 3 574 oz as u s new home sales fall 11 1 in november": 1798072609,
-  "margin costs to tumble on fed rate bets in us clearing revamp": 1798072609,
-  "dollar rises after u s inflation data": 1798072609,
-  "fed overtightening could deepen global economic risks in 2027 bmi": 1798072609,
   "daily coffee report 12 22 26": 1798095481,
   "gold heads for weekly dip as fed rate hike bets weigh": 1798095481,
   "giá vàng bật tăng": 1798095481,
@@ -216,7 +201,15 @@
   "incomestkd 1x bitcoin 1x gold premium etf isbg n stock price latest news": 1798310140,
   "corporate america s pricing habits pose a challenge for the fed the 10 point for dec 26": 1798310140,
   "alma gold inc alglf pk stock price latest news": 1798324509,
-  "taurus gold corp targf pk stock price latest news": 1798324509
+  "taurus gold corp targf pk stock price latest news": 1798324509,
+  "người mua vàng nhẫn mất tới 64 triệu đồng lượng nếu đu đỉnh": 1798337460,
+  "bản tin nông sản hôm nay 27 12 giá cà phê dao động trong khoảng 74 600 75 000 đồng kg": 1798337460,
+  "contango silver gold inc ctgo to stock price latest news": 1798337460,
+  "kalgoorlie gold mining ltd kal ax stock price latest news": 1798337460,
+  "ice coffee warehouse stocks down 2 910 bags at 2 123 080 bags september 24": 1798337460,
+  "wishbone gold plc wsbn l stock price latest news": 1798337460,
+  "direxion daily gold miners index bear 2x etf dust n stock price latest news": 1798337460,
+  "thunder gold corp tgol v stock price latest news": 1798337460
  },
  "usd": {
   "2026-12-23T08:30:00-05:00": {
@@ -224,7 +217,7 @@
   }
  },
  "cal": {
-  "fetched": 1798324511.2268085,
+  "fetched": 1798337463.2289338,
   "events": [
    {
     "title": "Core PCE Price Index m/m",
