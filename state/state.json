@@ -16,14 +16,6 @@
  },
  "alert_ref_gold": 3568.7,
  "seen": {
-  "người mua vàng nhẫn mất tới 64 triệu đồng lượng nếu đu đỉnh": 1798337460,
-  "bản tin nông sản hôm nay 27 12 giá cà phê dao động trong khoảng 74 600 75 000 đồng kg": 1798337460,
-  "contango silver gold inc ctgo to stock price latest news": 1798337460,
-  "kalgoorlie gold mining ltd kal ax stock price latest news": 1798337460,
-  "ice coffee warehouse stocks down 2 910 bags at 2 123 080 bags september 24": 1798337460,
-  "wishbone gold plc wsbn l stock price latest news": 1798337460,
-  "direxion daily gold miners index bear 2x etf dust n stock price latest news": 1798337460,
-  "thunder gold corp tgol v stock price latest news": 1798337460,
   "tiết kiệm vàng hay chứng khoán kênh nào sinh lời hơn": 1798362510,
   "chuyên gia vàng vẫn là kênh đáng đầu tư trong dài hạn": 1798362510,
   "vàng có thể trở lại mốc 5 000 usd ounce năm 2027 vì sao các ngân hàng lớn vẫn đặt cược vào": 1798362510,
@@ -190,7 +182,18 @@
   "dollar to stay resilient in first half of 2027 before softening maybank": 1798584393,
   "cpi card group inc pmts historical prices the wall street journal": 1798584393,
   "ice coffee warehouse stocks down 6 664 bags at 620 633 bags may 23": 1798584393,
-  "fed may have to push rates above neutral fidelity s timmer says": 1798584393
+  "fed may have to push rates above neutral fidelity s timmer says": 1798584393,
+  "gold hovers near more than one month low ahead of fed minutes": 1798600331,
+  "dollar perched near 22 month high ahead of fed minutes": 1798600331,
+  "asia shares stumble dollar steady ahead of fed minutes": 1798600331,
+  "daily coffee report 12 29 26": 1798600331,
+  "giá cà phê lao dốc robusta việt nam cần bứt phá bằng chất lượng": 1798600331,
+  "gold holds steady as markets await fed minutes for rate clues": 1798600331,
+  "dollar caps best year since 2024 as investors bet on more gains": 1798600331,
+  "gold price falls to a five week low ahead of the fed minutes": 1798600331,
+  "s p 500 and gold are bullish unless formations violated for 12 28 26": 1798600331,
+  "investors will return to gold and silver after late fed pivot pgms will stabilize but won ": 1798600331,
+  "giá vàng thế giới quay đầu giảm do tình hình mỹ iran nóng lên giá trong nước đứng im": 1798600331
  },
  "usd": {
   "2026-12-23T08:30:00-05:00": {
@@ -199,7 +202,7 @@
   "2026-12-30T14:00:00-05:00": {}
  },
  "cal": {
-  "fetched": 1798584395.2130003,
+  "fetched": 1798600333.7906177,
   "events": [
    {
     "title": "FOMC Meeting Minutes",
