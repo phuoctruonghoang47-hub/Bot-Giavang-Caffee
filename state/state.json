@@ -1,18 +1,18 @@
 {
  "last_prices": {
-  "world_gold": 3572.0,
-  "world_gold_vnd": 111756075.44941728,
+  "world_gold": 3572.7,
+  "world_gold_vnd": 111777976.13609551,
   "domestic": {
    "Vàng miếng SJC": [
-    130400000,
-    134400000
+    129200000,
+    133200000
    ],
    "Nhẫn trơn PNJ 999.9": [
-    125000000,
-    129500000
+    124000000,
+    128500000
    ]
   },
-  "coffee": 74700
+  "coffee": 74000
  },
  "alert_ref_gold": 3568.7,
  "seen": {
@@ -202,7 +202,7 @@
   "2026-12-30T14:00:00-05:00": {}
  },
  "cal": {
-  "fetched": 1798600333.7906177,
+  "fetched": 1798618774.458571,
   "events": [
    {
     "title": "FOMC Meeting Minutes",
