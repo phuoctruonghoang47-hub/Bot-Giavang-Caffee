@@ -1,18 +1,18 @@
 {
  "last_prices": {
-  "world_gold": 3543.7,
-  "world_gold_vnd": 110806574.88586614,
+  "world_gold": 3572.0,
+  "world_gold_vnd": 111691476.56187427,
   "domestic": {
    "Vàng miếng SJC": [
-    129200000,
-    133200000
+    129100000,
+    133100000
    ],
    "Nhẫn trơn PNJ 999.9": [
-    125000000,
-    129500000
+    126000000,
+    130500000
    ]
   },
-  "coffee": 74000
+  "coffee": 73400
  },
  "alert_ref_gold": 3576.1,
  "seen": {
