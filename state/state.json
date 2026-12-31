@@ -16,11 +16,6 @@
  },
  "alert_ref_gold": 3528.6,
  "seen": {
-  "graniteshares yieldboost gold miners etf nugy o stock price latest news": 1798404731,
-  "adrian meredith coffee distributing corp profile and biography": 1798404731,
-  "serabi gold plc srbif pk stock price latest news": 1798404731,
-  "san lorenzo gold corp snlgf pk stock price latest news": 1798404731,
-  "spdr gold shares sgld si stock price latest news": 1798404731,
   "tổng thống trump gọi fed là kẻ thù lớn nhất của nước mỹ": 1798417788,
   "gold edges lower as investors assess rising mideast tensions": 1798417788,
   "bản tin nông sản hôm nay 28 12 giá cà phê giá hồ tiêu tăng": 1798417788,
@@ -208,7 +203,24 @@
   "nông sản hôm nay 30 12 giá cà phê tiếp tục trượt dốc hồ tiêu tăng mạnh": 1798655863,
   "8 biểu đồ phác họa năm 2026 đầy biến động của kinh tế thế giới dầu có lúc nhân đôi giá vàn": 1798655863,
   "wsj dollar index rises 0 19 to 100 78": 1798655863,
-  "orezone gold corp orzcf stock price today the wall street journal": 1798655863
+  "orezone gold corp orzcf stock price today the wall street journal": 1798655863,
+  "gold drops as fed minutes boost rate hike expectations": 1798676135,
+  "world shares stay down after hawkish fed minutes oil drops": 1798676135,
+  "gold and silver extend losses as hawkish fed minutes sink wall street crude oil tumbles ki": 1798676135,
+  "treasury yields lower after fed minutes": 1798676135,
+  "gold wallows at five week low on fed s hawkish tilt dollar strength": 1798676135,
+  "fed minutes show all officials supported december rate hike": 1798676135,
+  "arabica coffee rebounds as pending brazil coffee gradings fall": 1798676135,
+  "colombia s coffee output fell 19 in january": 1798676135,
+  "gold futures lose ground as u s dollar gains": 1798676135,
+  "gold and silver will gain in 2027 as economic weakness softens fed hawks and the dollar tr": 1798676135,
+  "emerging market investor mood at 2 year low as fed ai fears mount hsbc survey shows": 1798676135,
+  "gold could reclaim 4 500 in 2027 even as silver s recovery potential builds saxo bank": 1798676135,
+  "fed hike expectations hold u s dollar near 22 month high": 1798676135,
+  "gold spot prices silver prices platinum palladium": 1798676135,
+  "india cenbank report sees banks bad loans stable flags stress in consumer gold loans": 1798676135,
+  "kirin holdings initiates supporting coffee plantations in vietnam to gain rainforest allia": 1798676135,
+  "short term treasury yields inch lower as investors assess fed minutes": 1798676135
  },
  "usd": {
   "2026-12-23T08:30:00-05:00": {
@@ -220,7 +232,7 @@
   }
  },
  "cal": {
-  "fetched": 1798650788.4211605,
+  "fetched": 1798676137.1496112,
   "events": [
    {
     "title": "FOMC Meeting Minutes",
