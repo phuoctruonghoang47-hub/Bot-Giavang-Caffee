@@ -16,29 +16,6 @@
  },
  "alert_ref_gold": 3576.1,
  "seen": {
-  "daily:🥇 Vàng:2026-12-29": 1798508581,
-  "gold inches higher as investors await fed minutes for rate clues": 1798508581,
-  "giá vàng mất mốc 3 600 usd oz vì usd phát huy vai trò hầm trú ẩn trước bất ổn địa chính tr": 1798508581,
-  "bản tin nông sản hôm nay 29 12 giá cà phê giảm": 1798508581,
-  "daily coffee report 12 28 26": 1798508581,
-  "u s treasury yields steady amid u s strike on cuba": 1798508581,
-  "arabica coffee declines with the brazilian real": 1798508581,
-  "steve liesman the president has more power to lower rates more quickly than the fed": 1798508581,
-  "dollar strengthens after u s attack on cuba": 1798508581,
-  "gold silver platinum news opinion analysis": 1798508581,
-  "president trump the fed is the enemy": 1798508581,
-  "gold down but not out standard chartered sees prices averaging 4 500 in q1 2027": 1798508581,
-  "giá vàng sẽ chịu tác động ra sao khi căng thẳng địa chính trị gia tăng": 1798508581,
-  "gold in a box with upside to unlock": 1798508581,
-  "gold silver prices fall in post holiday trading": 1798508581,
-  "the price of gold today dec 28 2026 and the best places to buy": 1798508581,
-  "gold price today price of gold per ounce 24 hour spot chart": 1798508581,
-  "giá vàng chứng khoán thế giới biến động dữ dội": 1798508581,
-  "gold falls below 3 590 silver sheds over 2 as u s dollar strengthens following strikes on ": 1798508581,
-  "firm dollar and fed rate hike bets pressure gold": 1798508581,
-  "tin tức tối 28 12 giá vàng giảm mạnh sau tin mỹ tấn công cuba": 1798508581,
-  "morning call sheet cuba strike chip export controls and fed policy risks": 1798508581,
-  "một năm biến động của giá vàng mua ở đỉnh lỗ hơn 60 triệu đồng lượng": 1798508581,
   "giá vàng dầu mỏ đồng loạt tăng": 1798534795,
   "giải bài toán gia tăng giá trị cho cà phê robusta việt": 1798534795,
   "bất ngờ giá vàng pnj": 1798534795,
@@ -235,7 +212,19 @@
   "toogood gold corp tggcf pk stock price latest news": 1798752530,
   "freeman gold corp fman v stock price latest news": 1798752530,
   "download mgcz28 data e micro gold dec 2028 price data": 1798752530,
-  "first trust enhanced stocks bonds gold etf esbg n stock price latest news": 1798752530
+  "first trust enhanced stocks bonds gold etf esbg n stock price latest news": 1798752530,
+  "daily:🥇 Vàng:2027-01-01": 1798768801,
+  "galiano gold inc gau n stock price latest news": 1798768801,
+  "gold and silver suffer worst years on record": 1798768801,
+  "dollar extends rally to reach highest level since march 2025": 1798768801,
+  "u s copper tariffs ignite fresh inflation fears creating another headwind for gold in 2027": 1798768801,
+  "gold price will rise to 4 500 oz in 2027 silver will reach 56 oz as inflation cools and th": 1798768801,
+  "precious metals prices canada gold silver platinum palladium rhodium in cad": 1798768801,
+  "dollar strength pressures coffee prices": 1798768801,
+  "us weekly jobless claims edge up from cyber attack induced lows": 1798768801,
+  "gorilla gold mines ltd gg8 ax stock price latest news": 1798768801,
+  "allied gold corporation a240 f stock price latest news": 1798768801,
+  "ice coffee warehouse stocks down 10 158 bags at 421 614 bags october 19": 1798768801
  },
  "usd": {
   "2026-12-30T14:00:00-05:00": {
@@ -244,7 +233,7 @@
   }
  },
  "cal": {
-  "fetched": 1798752532.093192,
+  "fetched": 1798768803.336242,
   "events": [
    {
     "title": "FOMC Meeting Minutes",
