@@ -1,7 +1,7 @@
 {
  "last_prices": {
-  "world_gold": 3593.7,
-  "world_gold_vnd": 112673298.27095085,
+  "world_gold": 3588.9,
+  "world_gold_vnd": 112522803.84133777,
   "domestic": {
    "Vàng miếng SJC": [
     129100000,
@@ -12,7 +12,7 @@
     130500000
    ]
   },
-  "coffee": 73400
+  "coffee": 73500
  },
  "alert_ref_gold": 3576.1,
  "seen": {
@@ -233,7 +233,7 @@
   }
  },
  "cal": {
-  "fetched": 1798768803.336242,
+  "fetched": 1798793158.549234,
   "events": [
    {
     "title": "FOMC Meeting Minutes",
