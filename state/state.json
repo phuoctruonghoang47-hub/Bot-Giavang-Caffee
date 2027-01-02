@@ -16,17 +16,6 @@
  },
  "alert_ref_gold": 3576.1,
  "seen": {
-  "gold hovers near more than one month low ahead of fed minutes": 1798600331,
-  "dollar perched near 22 month high ahead of fed minutes": 1798600331,
-  "asia shares stumble dollar steady ahead of fed minutes": 1798600331,
-  "daily coffee report 12 29 26": 1798600331,
-  "giá cà phê lao dốc robusta việt nam cần bứt phá bằng chất lượng": 1798600331,
-  "gold holds steady as markets await fed minutes for rate clues": 1798600331,
-  "dollar caps best year since 2024 as investors bet on more gains": 1798600331,
-  "gold price falls to a five week low ahead of the fed minutes": 1798600331,
-  "s p 500 and gold are bullish unless formations violated for 12 28 26": 1798600331,
-  "investors will return to gold and silver after late fed pivot pgms will stabilize but won ": 1798600331,
-  "giá vàng thế giới quay đầu giảm do tình hình mỹ iran nóng lên giá trong nước đứng im": 1798600331,
   "xuất khẩu cà phê gia lai đạt gần 1 5 tỉ usd dù giá giảm": 1798628525,
   "gold gains on bargain hunting but firm dollar limits upside": 1798628525,
   "u s dollar strengthens to nearly 22 month high": 1798628525,
@@ -205,7 +194,15 @@
   "download cgmd data megashort 3x canadian gold miners daily leveraged alternative etf price": 1798844879,
   "alma gold inc alglf pk stock price latest news": 1798844879,
   "major opportunities for vietnamese coffee in algeria": 1798844879,
-  "wsj dollar index rises 5 50 this year to 101 20": 1798844879
+  "wsj dollar index rises 5 50 this year to 101 20": 1798844879,
+  "daily:🥇 Vàng:2027-01-02": 1798860937,
+  "treasury yields mixed following underlying strength in retail sales": 1798860937,
+  "gold bullion securities ltd gg9b de stock price latest news": 1798860937,
+  "3x gold etf gldu n stock price latest news": 1798860937,
+  "pilbara gold ltd pgl ax stock price latest news": 1798860937,
+  "ice coffee warehouse stocks stable at 417 306 bags october 4": 1798860937,
+  "affinity gold corp afyg pk stock price latest news": 1798860937,
+  "awg american west gold ltd annual income statement": 1798860937
  },
  "usd": {
   "2026-12-30T14:00:00-05:00": {
@@ -214,7 +211,7 @@
   }
  },
  "cal": {
-  "fetched": 1798844881.6085238,
+  "fetched": 1798860940.1328323,
   "events": [
    {
     "title": "FOMC Meeting Minutes",
